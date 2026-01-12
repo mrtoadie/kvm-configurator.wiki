@@ -1,5 +1,5 @@
 Welcome to the kvm-configurator wiki!
 
-- [Install](Install.md)
+- [Install](Install)
 - [Configuration](Configuration)
-- [Release Notes](Release-notes.md)
+- [Release Notes](Release-Notes)
